@@ -1,14 +1,16 @@
 {
   "name": "upgrader-telegram-mini-app",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
-  "description": "UPGRADER Telegram Mini App: skill games with virtual points only",
+  "description": "UPGRADER Telegram Mini App with virtual COIN, skill games and liquid-glass interface",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
     "dev": "node --watch server.js"
   },
-  "engines": { "node": "22.x" },
+  "engines": {
+    "node": "22.x"
+  },
   "dependencies": {
     "better-sqlite3": "^11.8.1",
     "dotenv": "^16.4.7",
