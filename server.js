@@ -10,11 +10,11 @@ app.disable("x-powered-by");
 app.use(express.json({ limit: "200kb" }));
 app.use(express.static(path.join(__dirname, "public")));
 
-const PORT = Number(process.env.PORT || 3000);
-const BOT_TOKEN = process.env.BOT_TOKEN || "";
-const APP_URL = process.env.APP_URL || "";
-const DEV_AUTH = process.env.DEV_AUTH === "true" && process.env.NODE_ENV !== "production";
-const ADMIN_IDS = new Set((process.env.ADMIN_TELEGRAM_IDS || "").split(",").map(x => x.trim()).filter(Boolean));
+const PORT = Number(process.env.10000 || 3000);
+const BOT_TOKEN = process.env.9214898093:AAGwYVBlfK6QiWH3KE7XVtmvPPQWFUdKF3Q || "";
+const APP_URL = process.env.https://upgrader-mini-app.onrender.com || "";
+const DEV_AUTH = process.env.false === "true" && process.env.NODE_ENV !== "production";
+const ADMIN_IDS = new Set((process.env.8488440202 || "").split(",").map(x => x.trim()).filter(Boolean));
 
 const dataDir = path.join(__dirname, "data");
 fs.mkdirSync(dataDir, { recursive: true });
